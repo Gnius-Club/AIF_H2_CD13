@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ciudadanía Digital 13: Bragi</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+
+    <header>
+        <h1><span class="book-icon">🧑‍💻</span> <strong>Ciudadanía Digital Misión 13:Bragi</strong></h1>
+        <div class="header-widgets">
+            <div class="timer-container">
+                <span id="timer">⏱️ 00:00</span>
+                <button id="startStop">Start</button>
+                <button id="reset">Reset</button>
+            </div>
+            <div class="theme-toggle">
+                <i class="fas fa-sun"></i>
+                <label class="switch">
+                    <input type="checkbox" id="theme-toggle-input">
+                    <span class="slider round"></span>
+                </label>
+                <i class="fas fa-moon"></i>
+            </div>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <aside class="activity-list">
+            <h2>Actividades</h2>
+            <ul>
+                <li><a href="#activity-0">👁️</a></li>
+                <li><a href="#activity-1">1</a></li>
+                <li><a href="#activity-2">2</a></li>
+                <li><a href="#activity-3">3</a></li>
+                <li><a href="#activity-4">4</a></li>
+            </ul>
+
+            <div class="sidebar-info">
+                <p>💡 Cada actividad está cuidadosamente diseñada para involucrar a los estudiantes.</p>
+                <p>⏱️ Se proporcionan estimaciones de tiempo para cada actividad para ayudarle a mantener el rumbo.</p>
+            </div>
+        </aside>
+
+        <main class="content">
+            <div class="progress-bar">
+                <div class="progress"></div>
+            </div>
+
+            <button id="toggle-dialogues">Mostrar todos los diálogos</button>
+
+            <!-- SECCIÓN "DE UN VISTAZO" (ANTES ACTIVITY-0) -->
+            <div class="activity-card" id="activity-0">
+                <h2><span class="book-icon">📝</span> De un Vistazo: Sesión Gnius</h2>
+                <p class="overview-subtitle">Resumen rápido de objetivos, materiales y preparación para el facilitador.</p>
+                <div class="overview-table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th style="width: 50%;">Objetivos, Tácticas y Entregable</th>
+                                <th style="width: 50%;">Materiales Específicos y Preparación Previa</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>
+                                    <strong>Objetivos:</strong>
+                                    <ul>
+                                        <li>Explorar el cruce entre inteligencia artificial y mente humana, comprendiendo beneficios y riesgos, y desarrollando criterios éticos para proteger la autonomía cognitiva y emocional.</li>
+                                        <li>Analizar los riesgos de la neurovigilancia y la invasión de la privacidad mental.</li>
+                                        <li>Identificar la manipulación emocional digital (publicidad dirigida, patrones de recomendación).</li>
+                                        <li>Reflexionar sobre el derecho a una mente privada.</li>
+                                    </ul>
+                                    <strong>Secuencia de Clase:</strong>
+                                    <ul>
+                                        <li><strong class="tactic-highlight">Recuerdo Relámpago</strong></li>
+                                        <li><strong class="tactic-highlight">Conexión Ada</strong></li>
+                                        <li><strong class="tactic-highlight">Challenge Express</strong></li>
+                                        <li><strong class="tactic-highlight">Ticket de Salida/Tweet de Aprendizaje</strong></li>
+                                    </ul>
+                                    <strong>Entregable Clave:</strong>
+                                    <ul>
+                                        <li>Mapeo de un "Algoritmo de Persuasión", identificando 3 componentes: Entradas de Datos, Objetivo del Algoritmo y Salida Manipuladora.</li>
+                                        <li>"Tweet de Aprendizaje" individual con una regla de oro personal para la autodefensa contra la manipulación emocional.</li>
+                                    </ul>
+                                </td>
+                                <td>
+                                    <strong>Materiales Específicos:</strong>
+                                    <ul>
+                                        <li>Proyector o pantalla interactiva.</li>
+                                        <li>Conexión a internet estable.</li>
+                                        <li>Chat de "Ada" activo y funcionando.</li>
+                                        <li>Presentación de diapositivas.</li>
+                                        <li>Cuadernos u hojas para escribir.</li>
+                                    </ul>
+                                    <strong>Preparación Previa para ESTA Sesión:</strong>
+                                    <ol>
+                                        <li><strong>Revisión de Misión (Interna):</strong>
+                                            <ul>
+                                                <li>Verificar conexión a internet.</li>
+                                                <li>Asegurar disponibilidad y carga de los dispositivos físicos (ej. tabletas, ordenadores).</li>
+                                                <li>Tener la presentación de diapositivas lista y en orden.</li>
+                                                <li>Probar el chat "Ada" para asegurar su operatividad.</li>
+                                            </ul>
+                                        </li>
+                                        <li><strong>Familiarización:</strong> Revisar el flujo de la sesión, los diálogos sugeridos y los tiempos de cada actividad.</li>
+                                    </ol>
+                                </td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+            <!-- FIN DE LA SECCIÓN "DE UN VISTAZO" -->
+
+            <div class="activity-card" id="activity-1">
+                <h2>⚡ Actividad 1: Recuerdo Relámpago ⏰ 5 minutos</h2>
+                <p>Activar el pensamiento crítico sobre los neuroderechos, de la misión anterior, a través de una dinámica de síntesis visual.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Recuerdo Relámpago ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 2. Recuerdo Relámpago: EmojiClave.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Vamos a empezar condensando la esencia de la misión pasada en un solo símbolo. En parejas, elijan un emoji que representa el concepto de 'Neuroderechos'. ¿Es un candado sobre un cerebro 🧠🔒? ¿Un escudo protegiendo un pensamiento 🛡️💬? ¿Una balanza ⚖️? No busco el emoji más obvio, sino el que tenga el argumento estratégico más sólido detrás.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Recuerdo Relámpago ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 3. Conexión con la nueva misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Excelente. Esos emojis representan la defensa de un espacio interior. Hoy, vamos a analizar las tácticas que ya se están usando para infiltrarse en ese espacio. No hablaremos de futuros distópicos, sino de la manipulación emocional que sucede ahora mismo en sus feeds de noticias, en sus listas de reproducción y en sus carritos de compra. Pasamos de la ley a la guerrilla de la atención."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-2">
+                <h2>⚡ Actividad 2: Conexión Ada ⏰ 20 minutos</h2>
+                <p>Fomentar una interacción autónoma y reflexiva con la plataforma, siguiendo el protocolo de comunicación.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Conexión Ada ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 4. Conexión Ada: Misión Bragi.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Conéctense. Inicien la interacción saludando a Ada. Cuando les soliciten qué misión van a desbloquear, la clave es:Misión Bragi. 🎯 Ada los sumergirá en el mundo de la publicidad dirigida emocionalmente y la neurovigilancia. Su objetivo es mapear las estrategias que usan las plataformas para predecir y manipular su estado de ánimo.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Conexión Ada ⏰ 19 minutos</h3>
+                            <p>Revisar diapositiva 5. Temporizador 20 min.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-3">
+                <h2>⚡ Actividad 3: Challenge Express ⏰ 10 minutos</h2>
+                <p>Presentar un reto de ingeniería inversa para deconstruir un sistema de manipulación emocional digital.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Challenge Express ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 6. Challenge Express: El Laboratorio de Ingeniería Inversa - Deconstruyendo la Máquina de la Persuasión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Todos han experimentado esto: piensas en algo y de repente, te aparece un anuncio. O te sientes un poco triste y tu aplicación de música te recomienda una lista de reproducción que parece leerte la mente. No es magia, es arquitectura de la persuasión. Hoy, ustedes serán los ingenieros que desmontan la máquina. Su misión: hacer ingeniería inversa a un sistema de recomendación para exponer sus tácticas de manipulación emocional."</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Challenge Express ⏰ 5 minutos</h3>
+                            <p>Revisar diapositiva 7. Acción: Mapeo del Algoritmo de Persuasión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“En equipos, tomen una hoja y mapeen la arquitectura de un algoritmo de recomendación de una plataforma como Spotify, Netflix o TikTok. Su mapa debe identificar 3 componentes clave: 
+                                <ol>
+                                    <li>Las Entradas de Datos (Inputs):¿Qué datos emocionales está recolectando el sistema sobre ustedes, sin que se den cuenta? No solo el 'me gusta'. Piensen en la velocidad con la que hacen scroll, la hora del día en que escuchan cierto tipo de música, las pausas que hacen en un video, el análisis de tono en los comentarios que escriben. Anoten al menos 3 'señales emocionales' que están alimentando a la máquina.</li> 
+                                    <li>El Objetivo del Algoritmo (Objetivo):¿Cuál es la verdadera meta del algoritmo? ¿Es 'hacerte feliz'? ¿O es maximizar una métrica de negocio como el 'tiempo de permanencia' en la aplicación o la 'probabilidad de compra'? Definan el objetivo real.</li> 
+                                    <li>La Salida Manipuladora (Output):¿Cómo usa el sistema esos datos para influir en su comportamiento? ¿Te recomienda un producto justo cuando tus datos sugieren que te sientes impulsivo? ¿Te muestra contenido que te indigna para mantenerte enganchado? Describan una táctica de salida concreta.</li>
+                                </ol> 
+                                 Tienen 5 minutos para deconstruir la máquina.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Challenge Express ⏰ 3 minutos</h3>
+                            <p>Revisar diapositiva 8. Acción: Exponiendo el Código.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Ahora, cada equipo de ingenieros expondrá su hallazgo más revelador. No me describirán todo el mapa. Elijan el vínculo más peligroso que encontraron entre una entrada de datos y una salida manipuladora. Expliquen a la sala cómo esa táctica específica explota una vulnerabilidad humana para cumplir un objetivo de negocio. El objetivo es que todos seamos conscientes de la arquitectura que nos rodea."</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="activity-card" id="activity-4">
+                <h2>⚡ Actividad 4: Ticket de Salida/Tweet de Aprendizaje ⏰ 5 minutos</h2>
+                <p>Destilar el complejo debate en un principio personal de soberanía cognitiva.</p>
+                <div class="steps">
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 1: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 9. Ticket de Salida: Tweet de Aprendizaje.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">“Antes de concluir, vamos a forjar un escudo. Redacten un tweet que sea su nueva regla de oro personal, su principio de autodefensa contra la manipulación emocional.<br>📣Ejemplo del maestro: Mi estado de ánimo no es un producto. Mi atención no está en venta. Cada recomendación algorítmica la trataré como lo que es: una oferta, no un reflejo de mi identidad. #SoberaníaEmocional <br> Ahora ustedes.”</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 2: Ticket de Salida/Tweet de Aprendizaje ⏰ 2 minutos</h3>
+                            <p>Revisar diapositiva 10. Puesta en común.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Compartan su regla de oro con un compañero. Analicen cómo sus escudos se complementan. La conciencia colectiva es nuestra mejor defensa".</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="step-card">
+                        <div class="step-content">
+                            <h3>Paso 3: Ticket de Salida/Tweet de Aprendizaje ⏰ 1 minutos</h3>
+                            <p>Revisar diapositiva 11. Cierre de Misión.</p>
+                        </div>
+                        <div class="collapsible">
+                            <button type="button" class="collapsible-button">Diálogo Sugerido</button>
+                            <div class="collapsible-content">
+                                <p class="dialogue assistant">"Hoy dejaron de ser usuarios pasivos de sistemas de recomendación y se convirtieron en sus analistas críticos. Entendieron que la conveniencia a menudo tiene un costo oculto: su autonomía. Proteger su mente es un acto diario de resistencia digital. Misión completada. ✅"</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
